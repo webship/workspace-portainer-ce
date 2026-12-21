@@ -1,0 +1,13 @@
+{
+  "--install --add-users` from a sites folder (dev, test, sandboxes, demos):": "--install --add-users` من مجلد مواقع (dev وtest وsandboxes وdemos):",
+  ".ddev.site to the app (the official portainer/portainer-ce image, an LTS release),": ".ddev.site إلى التطبيق (الصورة الرسمية portainer/portainer-ce، إصدار طويل الدعم)،",
+  "` runs the docker CLI on the project's own engine,": "` يشغّل أداة docker على محرّك المشروع نفسه،",
+  "` says what the app is; `--docker": "` يعرض ما هو التطبيق؛ `--docker",
+  "` sets up webship-js with the Portainer CE step pack; `--run` runs the suite.": "` يُعدّ webship-js مع حزمة خطوات Portainer CE؛ و`--run` يشغّل مجموعة الاختبارات.",
+  "`bash cmd-portainer-ce-project.sh": "`bash cmd-portainer-ce-project.sh",
+  "`bash cmd-tools-portainer-ce-cli.sh": "`bash cmd-tools-portainer-ce-cli.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "a DDEV project of type php with no database container, whose nginx sends https://": "مشروع DDEV من نوع php بلا حاوية قاعدة بيانات، يرسل nginx فيه https://",
+  "Portainer CE": "Portainer CE",
+  "A builder for Portainer CE container-management apps (an engine of their own, the test content of its step pack, the default accounts), and their tools": "منشئ لتطبيقات إدارة الحاويات Portainer CE (بمحرّك خاص بها، ومحتوى الاختبار لحزمة خطواتها، والحسابات الافتراضية)، وأدواتها"
+}
