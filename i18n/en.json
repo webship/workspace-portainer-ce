@@ -1,0 +1,11 @@
+[
+  "--install --add-users` from a sites folder (dev, test, sandboxes, demos):",
+  ".ddev.site to the app (the official portainer/portainer-ce image, an LTS release),",
+  "` runs the docker CLI on the project's own engine,",
+  "` says what the app is; `--docker",
+  "` sets up webship-js with the Portainer CE step pack; `--run` runs the suite.",
+  "`bash cmd-portainer-ce-project.sh",
+  "`bash cmd-tools-portainer-ce-cli.sh",
+  "`bash cmd-tools-testing.sh",
+  "a DDEV project of type php with no database container, whose nginx sends https://"
+]
