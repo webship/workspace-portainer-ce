@@ -543,7 +543,7 @@ PYEOF
   local feature="${WORKSPACE_SCRIPTS}/plugins/portainer-ce/site.feature" ;
   if [ -f "${feature}" ] && [ ! -f "${project_path}/tests/features/site.feature" ] ; then
     mkdir -p "${project_path}/tests/features" && cp "${feature}" "${project_path}/tests/features/site.feature" \
-      && echo "  tests/features/site.feature: a first feature for the login, the accounts in their roles, a list and a record" ;
+      && echo "  tests/features/site.feature: a first feature for the sign-in, the accounts in their roles, a list and a volume" ;
   fi
 
   # The scenarios log in as the default accounts: make sure the app has them.
